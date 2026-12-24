@@ -28,7 +28,8 @@ Welcome to **SAO 100 Floors**! Whether you write stories, draw maps, design boss
 | `⬜ 待認領` | ⬜ Open | No Floor Keeper yet |
 | `🤝 開放認領共創` | 🤝 Open Co-Creation | Has a pioneer draft, and a new keeper can take it over |
 | `🟡 建設中` | 🟡 Draft | Has a keeper or a first skeleton |
-| `🔵 規格完備` (some rows say `🔵 審核中`) | 🔵 Spec v1.0 | Written and data specs are complete |
+| `🔵 審核中` | 🔵 Under Review | Specs are still being reviewed |
+| `🔵 規格完備` | 🔵 Spec v1.0 | Written and data specs are complete |
 | `🟣 3D 實機演進中` | 🟣 3D Beta | Has a live 3D browser world that is still being improved |
 | `🟢 攻略級完工` | 🟢 Aincrad Gold | Certified as finished to the tower's highest standard |
 
