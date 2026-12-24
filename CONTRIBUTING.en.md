@@ -1,8 +1,8 @@
 ---
 ai_assisted: true
-ai_role: "AI translated CONTRIBUTING.md from Traditional Chinese and checked links and figures against it; awaiting human review"
+ai_role: "AI translated CONTRIBUTING.md from Traditional Chinese and checked links and figures against it; @HentaiP compared it with the original sentence by sentence"
 human_curator: "@justatipfromthedeadsequoiatree"
-human_reviewed: false
+human_reviewed: true
 ---
 
 # 🤝 Contributing Guide
